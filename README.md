@@ -1,62 +1,105 @@
-<h1 align="center">Hi, I'm Munawer 👋</h1>
-<h3 align="center">Mobile Application Engineer · Flutter · Native iOS & Android · DevOps Automation</h3>
+ <h1 align="center">Hey, I'm Munawer 👋</h1>
+
+<h3 align="center">Mobile & AI Engineer</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/munawer-dev/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/munawerdev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://gitlab.com/munawerdev"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"/></a>
-  <a href="https://pub.dev/packages/pagination_helper"><img src="https://img.shields.io/badge/pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="pub.dev"/></a>
-  <a href="mailto:munawer.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  Building Mobile Applications · Backend Systems · AI-Powered Products
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/munawer-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/munawerdev"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://gitlab.com/munawerdev"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" /></a>
+  <a href="mailto:munawer.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
-I build scalable, high-performance mobile applications with **Clean Architecture**, **TDD**, and predictable state management — and the tooling that makes shipping them fast. My work spans cross-platform Flutter, native iOS and Android, and the Node.js services behind them.
+### About Me
 
-- 🚢 Shipped production apps on Google Play and the App Store, including one with **100K+ downloads**
-- 🧱 Publish developer tooling on **pub.dev** and **BrickHub**
-- ⚙️ Automate release pipelines with **GitHub Actions** and **Fastlane**
-- 🎯 Currently deepening native **SwiftUI** and **Jetpack Compose** work alongside Flutter
+I'm a **Mobile & AI Engineer** passionate about building scalable applications and intelligent software solutions.
 
----
+I work across mobile platforms, backend development, and AI application engineering — combining modern architecture, clean code, and automation to turn ideas into reliable products.
 
-## 🛠️ Tech Stack
+- 🚀 Shipped production mobile applications with **100K+ downloads**.
+- 📱 Flutter, React Native, SwiftUI & Kotlin Compose.
+- ⚙️ Node.js, Python, FastAPI & REST APIs.
+- 🤖 LangChain, LLM Applications & RAG.
+- 🧱 Open-source contributor and creator of Flutter developer tools.
+- 🚢 CI/CD automation with Fastlane & GitHub Actions.
 
-| Category | Technologies |
-| :--- | :--- |
-| **Cross-Platform** | Flutter, Dart |
-| **Native iOS** | Swift, SwiftUI |
-| **Native Android** | Kotlin, Jetpack Compose |
-| **Backend** | Node.js, Express, REST APIs, WebSockets |
-| **Architecture & State** | Clean Architecture, TDD, BLoC / Cubit, Riverpod, Provider, GetX |
-| **Services & Integrations** | Firebase, Dio, get_it / injectable, Google Maps, Agora |
-| **DevOps & Automation** | GitHub Actions, Fastlane, Mason CLI, Git, GitLab CI |
+### Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,swift,kotlin,nodejs,firebase,git,github,gitlab,androidstudio&theme=dark" alt="Tech stack icons" />
+**Mobile Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,react,ts,swift,kotlin&theme=dark" />
 </p>
 
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,firebase&theme=dark" />
+</p>
+
+**AI & LLM Engineering**
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-LLM%20Applications-725AC1?style=flat-square" />
+  <img src="https://img.shields.io/badge/Chroma-Vector%20Database-EA6B54?style=flat-square" />
+  <img src="https://img.shields.io/badge/Embeddings-Semantic%20Search-316B83?style=flat-square" />
+</p>
+
+**Architecture & DevOps**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions&theme=dark" />
+</p>
+
+`Clean Architecture` · `SOLID` · `TDD` · `BLoC/Cubit` · `Riverpod` · `REST APIs` · `WebSockets` · `Fastlane` · `Mason CLI`
+
 ---
 
-## 🔥 Featured Open Source
+### Featured Projects
 
-### 🧱 [mason_cli](https://github.com/munawerdev/mason_cli) · [BrickHub](https://brickhub.dev)
-A collection of Mason bricks that scaffold a full Flutter architecture — Clean Architecture, Bloc, dependency injection, and authentication — in a single command, following TDD principles.
-- **Impact:** cuts architecture bootstrap setup time by **~70%**
-- Generates features pre-bundled with standard Cubit/Bloc directory states
+**[mason_cli](https://github.com/munawerdev/mason_cli)** · [BrickHub](https://brickhub.dev)
 
-### 🔢 [pagination_helper](https://github.com/munawerdev/pagination_helper) · [pub.dev](https://pub.dev/packages/pagination_helper)
-A lightweight, state-management-agnostic pagination utility for Dart & Flutter.
-- Offset, page, and cursor-based pagination for lists and grids
-- Works with Bloc, Provider, Riverpod, GetX, and plain `setState`
-- Infinite scrolling with minimal boilerplate · Android & iOS
+Reusable Mason bricks for generating Flutter application architecture.
+
+- Clean Architecture, BLoC, dependency injection & authentication.
+- Reduces architecture setup time by approximately **70%**.
+- Standardized project and feature generation.
+
+**[pagination_helper](https://github.com/munawerdev/pagination_helper)** · [pub.dev](https://pub.dev/packages/pagination_helper)
+
+Lightweight pagination utility for Dart & Flutter.
+
+- Offset, page-based & cursor-based pagination.
+- Supports Bloc, Provider, Riverpod, GetX & `setState`.
+- Reusable infinite scrolling with minimal boilerplate.
 
 ---
 
-## 📫 Let's Connect
+### Engineering Focus
 
-Open to collaborating on scalable architecture, native mobile work, automated release pipelines, and open-source tooling. Mirrors of some work live on [GitLab](https://gitlab.com/munawerdev) — reach me at **munawer.dev@gmail.com**.
+`Mobile Applications` · `Backend Engineering` · `AI-Powered Products` · `System Architecture` · `Developer Tooling` · `CI/CD Automation`
 
-<p align="left">
+I enjoy working across the entire product lifecycle — from mobile interfaces and backend services to AI integrations and automated deployments.
+
+---
+
+### Let's Connect
+
+**Open to new opportunities, engineering collaborations, and building impactful products.**
+
+<p>
+  <a href="https://www.linkedin.com/in/munawer-dev/">LinkedIn</a> ·
+  <a href="https://github.com/munawerdev">GitHub</a> ·
+  <a href="https://gitlab.com/munawerdev">GitLab</a> ·
+  <a href="mailto:munawer.dev@gmail.com">Email</a>
+</p>
+
+<p>
   <img src="https://komarev.com/ghpvc/?username=munawerdev&style=flat-square&color=blue" alt="Profile views" />
 </p>
