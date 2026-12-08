@@ -1,58 +1,59 @@
 <p align="center">
-  <a href="https://munawer.space-z.ai"><img src="assets/hero.svg" width="100%" alt="Hey, I'm Munawer — Mobile and AI Engineer" /></a>
+  <a href="https://munawer.space-z.ai"><img src="assets/hero.svg" width="100%" alt="Munawer Ali — Mobile and AI Engineer, with five production apps and baahy exceeding 100K downloads" /></a>
 </p>
 
 <p align="center">
-  <a href="https://munawer.space-z.ai">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/munawer-dev/">LinkedIn</a> ·
-  <a href="https://github.com/munawerdev">GitHub</a> ·
-  <a href="https://gitlab.com/munawerdev">GitLab</a> ·
+  <a href="https://munawer.space-z.ai">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/munawer-dev/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/munawerdev">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://gitlab.com/munawerdev">GitLab</a> &nbsp;·&nbsp;
   <a href="mailto:munawer.dev@gmail.com">Email</a>
 </p>
 
-## About
+## Profile
 
-I'm a **Mobile & AI Engineer** with nearly four years of experience building and shipping production mobile applications. **Flutter is my primary strength**, supported by hands-on work in native iOS and Android, React Native, backend development, and AI-powered applications.
+I'm a **Mobile & AI Engineer** with nearly four years of experience building and shipping real-world applications. **Flutter is my primary strength**. I also work with native iOS and Android, React Native, backend services, and AI-powered product features.
 
-I enjoy building complete products: intuitive mobile experiences, reliable APIs and real-time features, and AI capabilities such as retrieval-augmented generation (RAG) and LLM-powered agents.
+My focus is on building complete software, not only screens: structuring maintainable applications, connecting them to reliable APIs, implementing real-time workflows, integrating AI capabilities, and delivering releases to the stores.
 
-<p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal summary of my mobile, backend and AI engineering skills" />
-</p>
+## What I've achieved
 
-## Engineering Focus
+| **5 production apps** | **100K+ downloads** | **10K+ downloads** | **~70% less setup** |
+| --- | --- | --- | --- |
+| Published across different product domains | baahy marketplace | Ujra ride-hailing app | Repetitive Flutter architecture setup with my Mason tooling |
 
-| Area | Technologies and practices |
+I've worked on products across **e-commerce, ride-hailing, fleet management, social events, and coaching**. I've also implemented real-time features such as driver tracking and built CI/CD workflows for mobile delivery.
+
+## What I can build
+
+| I can help build | What that includes |
 | --- | --- |
-| **Mobile engineering** | Flutter, Dart, BLoC/Cubit, Riverpod, Clean Architecture, Firebase |
-| **Native & cross-platform** | Swift, SwiftUI, Kotlin, Jetpack Compose, React Native, TypeScript |
-| **Backend engineering** | Node.js, Python, FastAPI, REST APIs, WebSockets |
-| **AI engineering** | LangChain, LangGraph, RAG, LLM integration, Chroma |
-| **Quality & delivery** | SOLID, TDD, GitHub Actions, Fastlane, CI/CD, App Store and Google Play releases |
+| **Production mobile applications** | Flutter apps, app architecture, BLoC/Cubit state management, API integration, Firebase, testing, and Play Store / App Store delivery |
+| **Native and cross-platform apps** | iOS with SwiftUI, Android with Kotlin and Jetpack Compose, and React Native with TypeScript |
+| **Backend services and real-time systems** | Node.js and Python/FastAPI services, REST APIs, WebSockets, live tracking, and application integrations |
+| **AI-powered applications** | LLM integrations, RAG pipelines, LangChain and LangGraph workflows, vector search, and AI features shared across web and mobile clients |
 
-## Selected Production Apps
+## Selected production work
 
-I've contributed to **five production applications** across e-commerce, ride-hailing, fleet management, and social products.
-
-| App | Product area | Highlights |
+| Product | Domain | Product experience |
 | --- | --- | --- |
-| **baahy** | E-commerce marketplace | Libya's largest online shopping platform; **100K+ downloads** |
-| **Ujra** | Ride-hailing | Live driver tracking; **10K+ downloads** |
-| **Fleet ITK** | Fleet management | Fleet operations and real-time tracking |
-| **Cotch Citi** | Social events | Event and community-focused mobile experience |
+| **baahy** | E-commerce | Online marketplace for Libya; the product has surpassed **100K downloads** |
+| **Ujra** | Ride-hailing | Ride booking and live driver tracking; the product has surpassed **10K downloads** |
+| **Fleet ITK** | Fleet management | Tools for fleet operations, drivers, and managers |
+| **Cotch Citi** | Social events | Mobile experience for events and community |
 | **Karen Ruimy** | Coaching | Spiritual coaching app with an AI companion |
 
-## AI Projects
+## AI projects
 
 **AI Video Assistant** · Python, Streamlit, RAG
 
-Turns YouTube videos or local video files into structured summaries, action items, key decisions, and open questions. Includes transcript-grounded chat and supports English and Hinglish.
+Processes YouTube links or local videos, then produces summaries, action items, key decisions, and open questions. Includes chat grounded in the video transcript and supports English and Hinglish.
 
 **RAG & AI Agent Application** · Python, FastAPI, LangChain, LangGraph
 
-An agent-based application with a FastAPI backend and separate web and Flutter clients, keeping AI workflows in one backend for reuse across platforms.
+An AI application built around a shared backend, with LangGraph agent workflows and separate web and Flutter clients. The approach keeps the AI logic in one service instead of duplicating it across platforms.
 
-## Open Source
+## Open source
 
 **[pagination_helper](https://github.com/munawerdev/pagination_helper)** · [pub.dev](https://pub.dev/packages/pagination_helper)
 
@@ -60,16 +61,23 @@ A state-management-agnostic pagination package for Dart and Flutter lists and gr
 
 **[mason_cli](https://github.com/munawerdev/mason_cli)** · [Mason TDD brick](https://brickhub.dev/bricks/mason_tdd)
 
-Flutter project-generation tooling for Clean Architecture, BLoC, dependency injection, and authentication. The workflow reduces repetitive architecture setup by roughly **70%**.
+Reusable Flutter project-generation tooling for Clean Architecture, BLoC, dependency injection, and authentication. It reduces repetitive project setup by roughly **70%**.
 
-## Let's Connect
+## Technical toolkit
 
-I'm interested in building useful products, solving engineering problems, and collaborating with teams working across mobile and AI.
+- **Mobile:** Flutter, Dart, BLoC/Cubit, Riverpod, Firebase
+- **Native & cross-platform:** Swift, SwiftUI, Kotlin, Jetpack Compose, React Native, TypeScript
+- **Backend:** Node.js, Python, FastAPI, REST APIs, WebSockets
+- **AI:** LangChain, LangGraph, RAG, LLM APIs, Chroma
+- **Engineering & delivery:** Clean Architecture, SOLID, TDD, Git, GitHub Actions, Fastlane, CI/CD
+
+## Let's connect
+
+I'm open to mobile engineering roles, product development opportunities, and collaborations where strong mobile engineering meets backend and AI capabilities.
 
 <p align="center">
-  <a href="https://munawer.space-z.ai">Website</a> ·
-  <a href="https://www.linkedin.com/in/munawer-dev/">LinkedIn</a> ·
-  <a href="https://github.com/munawerdev">GitHub</a> ·
-  <a href="https://gitlab.com/munawerdev">GitLab</a> ·
+  <a href="https://munawer.space-z.ai">Website</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/munawer-dev/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/munawerdev">GitHub</a> &nbsp;·&nbsp;
   <a href="mailto:munawer.dev@gmail.com">Email</a>
 </p>
