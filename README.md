@@ -1,117 +1,73 @@
-<h1 align="center">Hey, I'm Munawer 👋</h1>
-
-<h3 align="center">Mobile & AI Engineer</h3>
-
 <p align="center">
-  Flutter apps in production · Backend services · LLM-powered products
+  <a href="https://munawer.space-z.ai"><img src="assets/hero.svg" width="100%" alt="Hey, I'm Munawer — Mobile and AI Engineer" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/munawer-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/munawerdev"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
-  <a href="https://gitlab.com/munawerdev"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" /></a>
-  <a href="mailto:munawer.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://munawer.space-z.ai">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/munawer-dev/">LinkedIn</a> ·
+  <a href="https://github.com/munawerdev">GitHub</a> ·
+  <a href="https://gitlab.com/munawerdev">GitLab</a> ·
+  <a href="mailto:munawer.dev@gmail.com">Email</a>
 </p>
 
----
+## About
 
-### About Me
+I'm a **Mobile & AI Engineer** with nearly four years of experience building and shipping production mobile applications. **Flutter is my primary strength**, supported by hands-on work in native iOS and Android, React Native, backend development, and AI-powered applications.
 
-I'm a Flutter engineer with nearly four years of experience shipping cross-platform apps to Google Play and the App Store, and I now build AI features on top of them: RAG pipelines, LangGraph agents and FastAPI backends.
+I enjoy building complete products: intuitive mobile experiences, reliable APIs and real-time features, and AI capabilities such as retrieval-augmented generation (RAG) and LLM-powered agents.
 
-- 🚀 **5 production apps** published, including **100K+ downloads** on baahy (Libya's largest online shopping platform) and 10K+ on Ujra (ride-hailing)
-- 📱 **Production:** Flutter & Dart, Clean Architecture, BLoC/Cubit
-- 🧪 **Hands-on projects:** SwiftUI, Kotlin & Jetpack Compose, React Native (TypeScript)
-- 🤖 **AI:** Python, FastAPI, LangChain, LangGraph, RAG, Chroma
-- 🧱 Creator of open-source Flutter developer tooling
-- 🚢 Mobile CI/CD with Fastlane & GitHub Actions
-
-### Tech Stack
-
-**Production: Mobile**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" />
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal summary of my mobile, backend and AI engineering skills" />
 </p>
 
-**Also built with: Native & Cross-platform**
+## Engineering Focus
 
-<p>
-  <img src="https://skillicons.dev/icons?i=swift,kotlin,react,ts&theme=dark" />
-</p>
-
-**Backend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,mongodb,postgres&theme=dark" />
-</p>
-
-**AI & LLM Engineering**
-
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-Agents-1C3C3C?style=flat-square" />
-  <img src="https://img.shields.io/badge/RAG-LLM%20Applications-725AC1?style=flat-square" />
-  <img src="https://img.shields.io/badge/Chroma-Vector%20Database-EA6B54?style=flat-square" />
-</p>
-
-**Architecture & Release Automation**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions&theme=dark" />
-</p>
-
-`Clean Architecture` · `SOLID` · `TDD` · `BLoC/Cubit` · `Riverpod` · `REST APIs` · `WebSockets` · `Fastlane` · `Mason CLI`
-
----
-
-### Published Apps
-
-| App | What it is |
+| Area | Technologies and practices |
 | --- | --- |
-| **baahy** | E-commerce marketplace for Libya's largest online shopping platform (100K+ downloads) |
-| **Ujra** | Ride-hailing app with live driver tracking (10K+ downloads) |
-| **Fleet ITK** | Real-time fleet management for drivers and managers |
-| **Cotch Citi** | Social events platform, with Fastlane + GitHub Actions CI/CD |
-| **Karen Ruimy** | Spiritual coaching app with an AI companion |
+| **Mobile engineering** | Flutter, Dart, BLoC/Cubit, Riverpod, Clean Architecture, Firebase |
+| **Native & cross-platform** | Swift, SwiftUI, Kotlin, Jetpack Compose, React Native, TypeScript |
+| **Backend engineering** | Node.js, Python, FastAPI, REST APIs, WebSockets |
+| **AI engineering** | LangChain, LangGraph, RAG, LLM integration, Chroma |
+| **Quality & delivery** | SOLID, TDD, GitHub Actions, Fastlane, CI/CD, App Store and Google Play releases |
 
----
+## Selected Production Apps
 
-### AI Projects
+I've contributed to **five production applications** across e-commerce, ride-hailing, fleet management, and social products.
+
+| App | Product area | Highlights |
+| --- | --- | --- |
+| **baahy** | E-commerce marketplace | Libya's largest online shopping platform; **100K+ downloads** |
+| **Ujra** | Ride-hailing | Live driver tracking; **10K+ downloads** |
+| **Fleet ITK** | Fleet management | Fleet operations and real-time tracking |
+| **Cotch Citi** | Social events | Event and community-focused mobile experience |
+| **Karen Ruimy** | Coaching | Spiritual coaching app with an AI companion |
+
+## AI Projects
 
 **AI Video Assistant** · Python, Streamlit, RAG
 
-Transcribes a YouTube URL or local video (English and Hinglish), then generates a title, summary, action items, key decisions and open questions, with a RAG chat grounded in the transcript.
+Turns YouTube videos or local video files into structured summaries, action items, key decisions, and open questions. Includes transcript-grounded chat and supports English and Hinglish.
 
 **RAG & AI Agent Application** · Python, FastAPI, LangChain, LangGraph
 
-RAG and agent-based application with a FastAPI backend, LangGraph agent workflows, and both web and Flutter clients.
+An agent-based application with a FastAPI backend and separate web and Flutter clients, keeping AI workflows in one backend for reuse across platforms.
 
----
-
-### Open Source
+## Open Source
 
 **[pagination_helper](https://github.com/munawerdev/pagination_helper)** · [pub.dev](https://pub.dev/packages/pagination_helper)
 
-State-management-agnostic pagination for Dart & Flutter lists and grids.
+A state-management-agnostic pagination package for Dart and Flutter lists and grids, supporting offset, page-based, and cursor-based pagination.
 
-- Offset, page-based & cursor-based pagination
-- Works with Bloc, Provider, Riverpod, GetX & `setState`
+**[mason_cli](https://github.com/munawerdev/mason_cli)** · [Mason TDD brick](https://brickhub.dev/bricks/mason_tdd)
 
-**[mason_cli](https://github.com/munawerdev/mason_cli)** · [BrickHub](https://brickhub.dev/bricks/mason_tdd)
+Flutter project-generation tooling for Clean Architecture, BLoC, dependency injection, and authentication. The workflow reduces repetitive architecture setup by roughly **70%**.
 
-Mason bricks that generate Flutter projects in one command.
+## Let's Connect
 
-- Clean Architecture, BLoC, dependency injection & authentication
-- Cuts architecture setup time by roughly **70%**
+I'm interested in building useful products, solving engineering problems, and collaborating with teams working across mobile and AI.
 
----
-
-### Let's Connect
-
-**Open to new opportunities, engineering collaborations, and building impactful products.**
-
-<p>
+<p align="center">
+  <a href="https://munawer.space-z.ai">Website</a> ·
   <a href="https://www.linkedin.com/in/munawer-dev/">LinkedIn</a> ·
   <a href="https://github.com/munawerdev">GitHub</a> ·
   <a href="https://gitlab.com/munawerdev">GitLab</a> ·

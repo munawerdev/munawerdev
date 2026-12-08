@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Munawer's developer profile</title>
+<desc id="desc">Terminal-style summary of Munawer's mobile, backend, AI and production engineering experience.</desc>
+<rect width="1200" height="440" rx="22" fill="#0B1020"/>
+<rect x="1" y="1" width="1198" height="438" rx="21" fill="none" stroke="#263247"/>
+<rect x="22" y="22" width="1156" height="396" rx="14" fill="#0E1728" stroke="#25334A"/>
+<circle cx="50" cy="51" r="6" fill="#FF7777"/><circle cx="72" cy="51" r="6" fill="#F4C86A"/><circle cx="94" cy="51" r="6" fill="#59E1C2"/>
+<text x="600" y="56" text-anchor="middle" fill="#71839B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">munawer@dev: ~</text>
+<line x1="22" y1="78" x2="1178" y2="78" stroke="#25334A"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">
+  <text x="58" y="119" fill="#59E1C2" font-weight="700">$</text><text x="88" y="119" fill="#F4F7FC" font-weight="700">whoami</text>
+  <text x="88" y="151" fill="#D7E0EE">Munawer Ali  ·  Mobile &amp; AI Engineer  ·  nearly 4 years</text>
+  <text x="58" y="197" fill="#59E1C2" font-weight="700">$</text><text x="88" y="197" fill="#F4F7FC" font-weight="700">build --mobile</text>
+  <text x="88" y="229" fill="#B7C5D8">Flutter · Dart · BLoC/Cubit · Clean Architecture · SwiftUI · Kotlin · React Native</text>
+  <text x="58" y="275" fill="#59E1C2" font-weight="700">$</text><text x="88" y="275" fill="#F4F7FC" font-weight="700">build --backend</text>
+  <text x="88" y="307" fill="#B7C5D8">Node.js · Python · FastAPI · REST APIs · WebSockets</text>
+  <text x="58" y="353" fill="#59E1C2" font-weight="700">$</text><text x="88" y="353" fill="#F4F7FC" font-weight="700">build --ai</text>
+  <text x="88" y="385" fill="#B7C5D8">LangChain · LangGraph · RAG · LLM integrations · Chroma</text>
+</g>
+<rect x="88" y="398" width="10" height="17" rx="1" fill="#59E1C2" opacity=".9"/>
+</svg>
